@@ -1,4 +1,4 @@
-const CACHE_NAME = 'willitplane-v1.5.14';
+const CACHE_NAME = 'willitplane-v1.5.15';
 const PRECACHE_URLS = [
   '/',
   '/index.html',
